@@ -6,4 +6,5 @@ Tässä projektissa on tarkoitus suunnitella nRF5340 Development Kit:llä client
 
 ## Arkkitehtuurikuva
 
-Tiedonsiirtoyhteyksiä ja projektin eri komponentteja kuvaava arkkitehtuurikaavio.
+![arkkitehtuurikuva](documents/Arkkitehtuurikuva_01.png)<br>
+*Tiedonsiirtoyhteyksiä ja projektin eri komponentteja kuvaava arkkitehtuurikaavio.*
