@@ -1,0 +1,5 @@
+# Kaikki build-hakemistot missä tahansa
+build/
+**/build/
+**/BUILD/
+**/BUILD-*/
