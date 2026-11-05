@@ -3,3 +3,9 @@ build/
 **/build/
 **/BUILD/
 **/BUILD-*/
+**/**/build/
+**/**/BUILD/
+**/**/**/BUILD-*/
+**/**/**/build/
+**/**/**/BUILD/
+**/**/**/BUILD-*/
