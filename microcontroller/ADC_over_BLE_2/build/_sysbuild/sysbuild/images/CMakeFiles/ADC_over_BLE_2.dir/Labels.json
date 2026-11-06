@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2-complete.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-build.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-configure.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-download.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-install.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-mkdir.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-patch.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ADC_over_BLE_2"
+		],
+		"name" : "ADC_over_BLE_2"
+	}
+}

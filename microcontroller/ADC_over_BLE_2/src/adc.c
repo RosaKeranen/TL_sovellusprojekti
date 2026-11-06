@@ -67,13 +67,16 @@ struct Measurement readADCValue(void)
 {
 	int16_t buf;
     struct Measurement m;
+
+    m.s = suunta;
+
     struct adc_sequence sequence = {
 	  .buffer = &buf,
 
 	  .buffer_size = sizeof(buf),
     };
 
-    printk("ADC reading:\n");
+    //printk("ADC reading:\n");
 	for (size_t i = 0U; i < ARRAY_SIZE(adc_channels); i++) 
     {
 		int err;
