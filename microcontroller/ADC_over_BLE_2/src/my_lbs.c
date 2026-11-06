@@ -23,6 +23,7 @@
 #include <zephyr/bluetooth/gatt.h>
 
 #include "my_lbs.h"
+#include "adc.h"
 
 LOG_MODULE_DECLARE(Lesson4_Exercise2);
 
@@ -150,4 +151,14 @@ int my_lbs_send_sensor_notify(uint32_t sensor_value)
 	}
 
 	return bt_gatt_notify(NULL, &my_lbs_svc.attrs[7], &sensor_value, sizeof(sensor_value));
+}
+
+/*Structin osoittimen lähettäminen */
+int my_lbs_send_struct_notify(struct Measurement *m)
+{
+	if (!notify_mysensor_enabled) {
+		return -EACCES;
+	}
+
+	return bt_gatt_notify(NULL, &my_lbs_svc.attrs[7], m, sizeof(*m));
 }

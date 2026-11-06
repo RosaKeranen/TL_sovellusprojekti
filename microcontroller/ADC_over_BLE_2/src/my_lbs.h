@@ -18,6 +18,7 @@ extern "C" {
 #endif
 
 #include <zephyr/types.h>
+#include "adc.h"
 
 /** @brief LBS Service UUID. */
 #define BT_UUID_LBS_VAL BT_UUID_128_ENCODE(0x00001523, 0x1212, 0xefde, 0x1523, 0x785feabcd123)
@@ -104,6 +105,8 @@ int my_lbs_send_button_state_notify(bool button_state);
  *           Otherwise, a (negative) error code is returned.
  */
 int my_lbs_send_sensor_notify(uint32_t sensor_value);
+
+int my_lbs_send_struct_notify(struct Measurement *m);
 
 #ifdef __cplusplus
 }

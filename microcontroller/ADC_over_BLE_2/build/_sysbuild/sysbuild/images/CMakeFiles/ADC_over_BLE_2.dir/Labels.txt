@@ -1,0 +1,13 @@
+# Target labels
+ ADC_over_BLE_2
+# Source files and their labels
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/CMakeFiles/ADC_over_BLE_2-complete.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-build.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-configure.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-download.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-install.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-mkdir.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-patch.rule
+/Users/olliheikkinen/nRF5340/ADC_over_BLE_2/build/_sysbuild/sysbuild/images/ADC_over_BLE_2-prefix/src/ADC_over_BLE_2-stamp/ADC_over_BLE_2-update.rule
