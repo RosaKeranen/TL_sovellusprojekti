@@ -43,6 +43,8 @@ static bool app_button_state;
 static struct k_work adv_work;
 /* STEP 15 - Define the data you want to stream over Bluetooth LE */
 static uint32_t app_sensor_value = 100;
+/*Muuttuja suunnan määrittämiselle Nappi 2*/
+int suunta = 0;
 
 static const struct bt_data ad[] = {
 	BT_DATA_BYTES(BT_DATA_FLAGS, (BT_LE_AD_GENERAL | BT_LE_AD_NO_BREDR)),
@@ -128,9 +130,12 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 
 	if ((has_changed & USER_BUTTON_2) && (button_state & USER_BUTTON_2)) 
 	{
-		printk("Nappi 2 alhaalla\n");
-		struct Measurement m = readADCValue();
-		printk("x = %d,  y = %d,  z = %d\n",m.x,m.y,m.z);
+		suunta = (suunta + 1) % 6;
+		printk("Nappi 2 painettu.\n");
+		printk("Suunta = %d\n", suunta)
+
+		/*struct Measurement m = readADCValue();
+		printk("x = %d,  y = %d,  z = %d\n",m.x,m.y,m.z);*/
 	}		
 	
 	if ((has_changed & USER_BUTTON_3) && (button_state & USER_BUTTON_3)) 
