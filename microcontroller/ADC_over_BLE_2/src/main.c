@@ -132,7 +132,7 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 	{
 		suunta = (suunta + 1) % 6;
 		printk("Nappi 2 painettu.\n");
-		printk("Suunta = %d\n", suunta)
+		printk("Suunta = %d\n", suunta);
 
 		/*struct Measurement m = readADCValue();
 		printk("x = %d,  y = %d,  z = %d\n",m.x,m.y,m.z);*/
