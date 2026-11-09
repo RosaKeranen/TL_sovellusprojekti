@@ -44,7 +44,9 @@ static struct k_work adv_work;
 /* STEP 15 - Define the data you want to stream over Bluetooth LE */
 static uint32_t app_sensor_value = 100;
 /*Muuttuja suunnan määrittämiselle Nappi 2*/
-int suunta = 0;
+uint16_t suunta = 0;
+// mittauksian aloitus muuttuja
+volatile bool mittaa_100_kpl = false;
 
 static const struct bt_data ad[] = {
 	BT_DATA_BYTES(BT_DATA_FLAGS, (BT_LE_AD_GENERAL | BT_LE_AD_NO_BREDR)),
@@ -98,17 +100,22 @@ static bool app_button_cb(void)
 void send_data_thread(void)
 {
 	while (1) {
-		// Simulate data 
-		simulate_data();
+		if (mittaa_100_kpl){
+			
+			mittaa_100_kpl = false;
 
-		int arvo1 = app_sensor_value;
-		int arvo2 = 200;
-		// Send notification, the function sends notifications only if a client is subscribed 
-		my_lbs_send_sensor_notify(arvo1);
-		k_sleep(K_MSEC(100));
-		my_lbs_send_sensor_notify(arvo2);
-		
-		k_sleep(K_MSEC(NOTIFY_INTERVAL));
+			for (int i = 0; i < 100; i++){
+				struct Measurement m = readADCValue();
+				printk("s= %d, x = %d,  y = %d,  z = %d\n",m.s,m.x,m.y,m.z);
+				my_lbs_send_struct_notify(&m);
+				
+				k_sleep(K_MSEC(100));
+			}
+
+			printk("100 mittausta tehty\n");
+		} 
+
+		k_sleep(K_MSEC(10));		
 	}
 
 
@@ -133,14 +140,14 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 		suunta = (suunta + 1) % 6;
 		printk("Nappi 2 painettu.\n");
 		printk("Suunta = %d\n", suunta);
-
-		/*struct Measurement m = readADCValue();
-		printk("x = %d,  y = %d,  z = %d\n",m.x,m.y,m.z);*/
+		
 	}		
 	
 	if ((has_changed & USER_BUTTON_3) && (button_state & USER_BUTTON_3)) 
 	{
 		printk("Nappi 3 alhaalla\n");
+		mittaa_100_kpl = true;
+		
 	}
 }
 static void on_connected(struct bt_conn *conn, uint8_t err)
@@ -220,6 +227,7 @@ int main(void)
 		printk("Failed to init LBS (err:%d)\n", err);
 		return -1;
 	}
+
 	LOG_INF("Bluetooth initialized\n");
 	k_work_init(&adv_work, adv_work_handler);
 	advertising_start();
