@@ -1,0 +1,18 @@
+[Unit]
+Description=BLE Gateway
+After=bluetooth.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/ble_gateway
+ExecStart=/root/ble_gateway/venv/bin/python /root/ble_gateway/ble_gateway.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+
+
+
