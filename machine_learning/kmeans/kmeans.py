@@ -3,29 +3,6 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 
-#luodaan testidataa
-
-testiData = np.zeros((600,3))
-
-testiData[0:100,:] = np.array([1800,1500,1500])   # X alas
-testiData[100:200,:] = np.array([1200,1500,1500]) # X ylös
-testiData[200:300,:] = np.array([1500,1800,1500]) # Y alas
-testiData[300:400,:] = np.array([1500,1200,1500]) # Y ylös
-testiData[400:500,:] = np.array([1500,1500,1800]) # Z alas
-testiData[500:600,:] = np.array([1500,1500,1200]) # Z ylös
-
-#kohinaa mukaan
-testiData += 20*np.random.randn(600,3)
-
-testiKeskiPisteet = np.array([
-    [1800, 1500, 1500],  
-    [1200, 1500, 1500],  
-    [1500, 1800, 1500],  
-    [1500, 1200, 1500],  
-    [1500, 1500, 1800],  
-    [1500, 1500, 1200]   
-])
-
 # Luetaan mittausdata CSV tiedostosta
 df = pd.read_csv('mittausdata.csv')
 oikeaData = df[['sensorvalue_x','sensorvalue_y','sensorvalue_z']].to_numpy()
@@ -38,8 +15,8 @@ oikeaData = df[['sensorvalue_x','sensorvalue_y','sensorvalue_z']].to_numpy()
 # Tässä alla kuuden keskipisteen arvonta
 
 keskipisteet = np.zeros((6,3))
-suurinArvo = np.max(oikeaData)
-pieninArvo = np.min(oikeaData)
+suurinArvo = np.max(oikeaData, axis=0)
+pieninArvo = np.min(oikeaData, axis=0)
 
 def keskipisteArvonta():
     keskipisteet = np.random.uniform(pieninArvo, suurinArvo, size=(6,3))
@@ -75,8 +52,8 @@ def etaisyys_3d(datapiste, keskipiste):
 
 # K-means - looppailua
 
-kierrokset = 10
-voitoEtaisyydet = np.zeros((6,1)) #vain yksi arvo per mitattu keskipiste
+kierrokset = 20
+voitoEtaisyydet = np.ones(6) #vain yksi arvo per mitattu keskipiste
 kumuSumma = np.zeros((6,4))
 arvonta = keskipisteArvonta()
 
@@ -91,11 +68,11 @@ for i in range(kierrokset):
         # ja luokitellaan voittaneet
         for rkp in range(rivit_KP):
             etaisyys = etaisyys_3d(oikeaData[rd],arvonta[rkp])
-            voitoEtaisyydet[rkp:rkp+1] = etaisyys
-            voittavaPiste = np.argmin(voitoEtaisyydet)
-            kumuSumma[voittavaPiste,3] += 1
-            dataRivi = oikeaData[rd]
-            kumuSumma[voittavaPiste, :3] += dataRivi
+            voitoEtaisyydet[rkp] = etaisyys
+        voittavaPiste = np.argmin(voitoEtaisyydet)
+        kumuSumma[voittavaPiste,3] += 1
+        dataRivi = oikeaData[rd]
+        kumuSumma[voittavaPiste, :3] += dataRivi
 
     print("KumuSumma ennen 0 tarkistusta, kierros", i,":\n", kumuSumma)
 
