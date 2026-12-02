@@ -53,7 +53,7 @@ def etaisyys_3d(datapiste, keskipiste):
 # K-means - looppailua
 
 kierrokset = 20
-voitoEtaisyydet = np.ones(6) #vain yksi arvo per mitattu keskipiste
+voitoEtaisyydet = np.zeros(6) #vain yksi arvo per mitattu keskipiste
 kumuSumma = np.zeros((6,4))
 arvonta = keskipisteArvonta()
 
@@ -74,14 +74,14 @@ for i in range(kierrokset):
         dataRivi = oikeaData[rd]
         kumuSumma[voittavaPiste, :3] += dataRivi
 
-    print("KumuSumma ennen 0 tarkistusta, kierros", i,":\n", kumuSumma)
+    #print("KumuSumma ennen 0 tarkistusta, kierros", i,":\n", kumuSumma)
 
     # Tähän uuden pisteen arvonta, jos count jollain pisteellä / pisteillä on 0
     rivit_kumusumma = np.size(kumuSumma, 0)
     for jotain in range(rivit_kumusumma):
         if kumuSumma[jotain, 3] == 0:
             yksiKeskipiste = yksiKeskipisteArvonta()
-            kumuSumma[jotain, :3] = yksiKeskipiste[0]
+            kumuSumma[jotain, :3] = yksiKeskipiste
             print("Uusi keskipiste ",jotain, ":", yksiKeskipiste)
 
     # Lasketaan uudet keskipisteet voitettujen pisteiden keskiarvoista
@@ -99,8 +99,8 @@ for i in range(kierrokset):
             uudet_KP[r,:3] = kumuSumma[r,:3]
     
     # Määritellään uudet keskipisteet seuraavaa kierrosta varten
-    print("KumuSumma kierros", i,":\n", kumuSumma)
-    print("Kierros ", i,":\n",uudet_KP)
+    #print("KumuSumma kierros", i,":\n", kumuSumma)
+    #print("Kierros ", i,":\n",uudet_KP)
     arvonta = uudet_KP
 
     # nollataan asioita kierroksen lopuksi
@@ -108,7 +108,31 @@ for i in range(kierrokset):
     kumuSumma = np.zeros((6,4))
 
 
-#print("Viimeiset keskipisteet:", uudet_KP)
+# Järjestetään keskipisteet ja kirjoitetaan tiedostoon
+
+jarjestetty = np.array([
+    uudet_KP[np.argmin(uudet_KP[:, 0])],  # pienin x
+    uudet_KP[np.argmax(uudet_KP[:, 0])],  # suurin x
+    uudet_KP[np.argmin(uudet_KP[:, 1])],  # pienin y
+    uudet_KP[np.argmax(uudet_KP[:, 1])],  # suurin y
+    uudet_KP[np.argmin(uudet_KP[:, 2])],  # pienin z
+    uudet_KP[np.argmax(uudet_KP[:, 2])]   # suurin z
+])
+
+with open("keskipisteet.h", "w") as f:
+    rows, cols = jarjestetty.shape
+
+    f.write(f"int CP[{rows}][{cols}] = {{\n")
+
+    for i, row in enumerate(jarjestetty):
+        values = ", ".join(str(int(v)) for v in row)
+
+        if i < rows - 1:
+            f.write(f"    {{{values}}},\n")
+        else:
+            f.write(f"    {{{values}}}\n")
+
+    f.write("};\n")
 
 
 # 3D kuvaaja
