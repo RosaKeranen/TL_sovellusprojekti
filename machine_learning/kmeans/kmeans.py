@@ -111,18 +111,18 @@ for i in range(kierrokset):
 # Järjestetään keskipisteet ja kirjoitetaan tiedostoon
 
 jarjestetty = np.array([
-    uudet_KP[np.argmin(uudet_KP[:, 0])],  # pienin x
     uudet_KP[np.argmax(uudet_KP[:, 0])],  # suurin x
-    uudet_KP[np.argmin(uudet_KP[:, 1])],  # pienin y
+    uudet_KP[np.argmin(uudet_KP[:, 0])],  # pienin x
     uudet_KP[np.argmax(uudet_KP[:, 1])],  # suurin y
-    uudet_KP[np.argmin(uudet_KP[:, 2])],  # pienin z
-    uudet_KP[np.argmax(uudet_KP[:, 2])]   # suurin z
+    uudet_KP[np.argmin(uudet_KP[:, 1])],  # pienin y
+    uudet_KP[np.argmax(uudet_KP[:, 2])],  # suurin z
+    uudet_KP[np.argmin(uudet_KP[:, 2])]   # pienin z
 ])
 
 with open("keskipisteet.h", "w") as f:
     rows, cols = jarjestetty.shape
 
-    f.write(f"int CP[{rows}][{cols}] = {{\n")
+    f.write(f"#ifndef KESKIPISTEET_H\n#define KESKIPISTEET_H\n\nstatic const int CP[{rows}][{cols}] = {{\n")
 
     for i, row in enumerate(jarjestetty):
         values = ", ".join(str(int(v)) for v in row)
@@ -132,7 +132,7 @@ with open("keskipisteet.h", "w") as f:
         else:
             f.write(f"    {{{values}}}\n")
 
-    f.write("};\n")
+    f.write("};\n\n#endif")
 
 
 # 3D kuvaaja

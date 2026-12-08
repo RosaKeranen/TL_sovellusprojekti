@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main_2"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main_2.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main_2-complete.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-build.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-configure.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-download.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-install.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-mkdir.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-patch.rule"
+		},
+		{
+			"file" : "/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/_sysbuild/sysbuild/images/TL_Project_Week6-main_2-prefix/src/TL_Project_Week6-main_2-stamp/TL_Project_Week6-main_2-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"TL_Project_Week6-main_2"
+		],
+		"name" : "TL_Project_Week6-main_2"
+	}
+}

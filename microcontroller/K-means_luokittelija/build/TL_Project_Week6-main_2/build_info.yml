@@ -1,0 +1,57 @@
+cmake:
+  application:
+    configuration-dir: '/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2'
+    source-dir: '/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2'
+  board:
+    name: 'nrf5340dk'
+    path:
+     - '/opt/nordic/ncs/v3.4.1/zephyr/boards/nordic/nrf5340dk'
+    qualifiers: 'nrf5340/cpuapp'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/opt/nordic/ncs/v3.4.1/nrf/dts/bindings'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/bindings'
+    files:
+     - '/opt/nordic/ncs/v3.4.1/zephyr/boards/nordic/nrf5340dk/nrf5340dk_nrf5340_cpuapp.dts'
+     - 'nrf5340dk_nrf5340_cpuapp_ns.overlay'
+    include-dirs:
+     - '/opt/nordic/ncs/v3.4.1/nrf/include'
+     - '/opt/nordic/ncs/v3.4.1/nrf/dts/common'
+     - '/opt/nordic/ncs/v3.4.1/nrf/dts/riscv'
+     - '/opt/nordic/ncs/v3.4.1/nrf/dts/arm'
+     - '/opt/nordic/ncs/v3.4.1/nrf/dts'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/include'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/include/zephyr'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/common'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/vendor'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/rx'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/x86'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/xtensa'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/sparc'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/riscv'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/posix'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/arm64'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/arm'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts/arc'
+     - '/opt/nordic/ncs/v3.4.1/zephyr/dts'
+    user-files:
+     - 'nrf5340dk_nrf5340_cpuapp_ns.overlay'
+  kconfig:
+    files:
+     - '/opt/nordic/ncs/v3.4.1/zephyr/boards/nordic/nrf5340dk/nrf5340dk_nrf5340_cpuapp_defconfig'
+     - '/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/prj.conf'
+     - '/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/TL_Project_Week6-main_2/zephyr/misc/generated/extra_kconfig_options.conf'
+     - '/Users/olliheikkinen/nRF5340/TL_Project_Week6-main_2/build/TL_Project_Week6-main_2/zephyr/.config.sysbuild'
+    user-files:
+     - 'prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/opt/nordic/ncs/toolchains/97226bad62/opt/zephyr-sdk'
+  vendor-specific:
+    nordic:
+      svdfile: '/opt/nordic/ncs/v3.4.1/modules/hal/nordic/nrfx/bsp/stable/mdk/nrf5340_application.svd'
+  zephyr:
+    version: '4.4.2'
+    zephyr-base: '/opt/nordic/ncs/v3.4.1/zephyr'
+version: '0.1.0'
