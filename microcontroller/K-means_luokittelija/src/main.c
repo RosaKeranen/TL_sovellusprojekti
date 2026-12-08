@@ -50,7 +50,6 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 	{
 		printk("Button 1 down, resetoidaan Confusion Matrix\n");
 
-		//printConfusionMatrix();
 		resetConfusionMatrix();
 	}
 
@@ -64,7 +63,6 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 			makeOneClassificationAndUpdateConfusionMatrix(direction);
 		}
 		
-		printConfusionMatrix();
 	}		
 	
 	if ((has_changed & USER_BUTTON_3) && (button_state & USER_BUTTON_3)) 
@@ -109,11 +107,8 @@ static void button_changed(uint32_t button_state, uint32_t has_changed)
 
 	if ((has_changed & USER_BUTTON_4) && (button_state & USER_BUTTON_4)) 
 	{
-		printk("button 4 down, 600 feikki mittausta");
-		makeHundredFakeClassifications();
+		printk("button 4 down, tulostetaan Confusion Matrix\n");
 		
-		//printk("button 4 down, one meas and classification with current direction =%d\n",direction);
-		//makeOneClassificationAndUpdateConfusionMatrix(direction);
 		printConfusionMatrix();
 	}		
 }

@@ -45,14 +45,25 @@ int CM[6][6]= {0};
 
 void printConfusionMatrix(void)
 {
-	printk("Confusion matrix = \n");
-   printk("       Ennustettu\n");
-	printk("       cp1 cp2 cp3 cp4 cp5 cp6\n");
-	for(int i = 0;i<6;i++)
-	{
-		printk("Tod cp%d %d   %d   %d   %d   %d   %d\n",i+1,CM[i][0],CM[i][1],CM[i][2],CM[i][3],CM[i][4],CM[i][5]);
-	}
+	
+   // Confusion matrix Pythonia varten
+
+    printk("CM_ALKU\n");
+
+    for(int i = 0; i < 6; i++)
+    {
+        printk("%d,%d,%d,%d,%d,%d\n",
+               CM[i][0],
+               CM[i][1],
+               CM[i][2],
+               CM[i][3],
+               CM[i][4],
+               CM[i][5]);
+    }
+
+    printk("CM_LOPPU\n");
 }
+
 
 void makeHundredFakeClassifications(void)
 {
@@ -65,7 +76,7 @@ void makeHundredFakeClassifications(void)
    ********/
 
    // EI KÄYTÖSSÄ ENÄÄN
-   // luodaan 600 feikki mittausta
+   // luodaan feikki mittauksia
 
    for(int i = 0; i < 600; i++)
    {
