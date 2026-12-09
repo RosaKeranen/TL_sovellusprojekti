@@ -1,0 +1,21 @@
+{
+  "toolchainPath": "c:\\ncs\\toolchains\\4f5b6ad6dd",
+  "sdkPath": "c:\\ncs\\v3.4.1",
+  "board": "nrf5340dk/nrf5340/cpuapp",
+  "boardDir": "c:\\ncs\\v3.4.1\\zephyr\\boards\\nordic\\nrf5340dk",
+  "boardDirs": [
+    "c:\\ncs\\v3.4.1\\zephyr\\boards\\nordic\\nrf5340dk"
+  ],
+  "optimizations": "default",
+  "cmakeArgs": [],
+  "confFiles": [
+    "prj.conf"
+  ],
+  "buildDirectory": "build",
+  "kconfigFragments": [],
+  "snippets": [],
+  "dtcOverlays": [
+    "nrf5340dk_nrf5340_cpuapp_ns.overlay"
+  ],
+  "extraDtcOverlays": []
+}
