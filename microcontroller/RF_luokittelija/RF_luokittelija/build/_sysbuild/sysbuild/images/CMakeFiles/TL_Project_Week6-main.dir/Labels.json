@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/CMakeFiles/TL_Project_Week6-main-complete.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-build.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-configure.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-download.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-install.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-mkdir.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-patch.rule"
+		},
+		{
+			"file" : "C:/ProjektiViikko6/TL_Project_Week6-main/build/_sysbuild/sysbuild/images/TL_Project_Week6-main-prefix/src/TL_Project_Week6-main-stamp/TL_Project_Week6-main-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"TL_Project_Week6-main"
+		],
+		"name" : "TL_Project_Week6-main"
+	}
+}
