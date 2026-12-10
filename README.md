@@ -20,7 +20,7 @@ Projektin tavoitteena oli toteuttaa järjestelmä, joka:
 *Tiedonsiirtoyhteyksiä ja projektin eri komponentteja kuvaava arkkitehtuurikaavio.*
 
 ![arkkitehtuurikuva2](documents/Arkkitehtuurikuva_02.png)<br>
-*Projektin koneoppimispuolen kuvaava arkkitehtuurikaavio.*
+*Projektin koneoppimispuolen arkkitehtuurikaavio.*
 
 ## Työkalut ja laitteet
 
@@ -64,7 +64,7 @@ Ja sama homma Random forest luokittelulla. Ohjelma hyödyntää opetuksen tuloks
 
 ## Confusion Matrix
 
-K-means algoritmin opetuksen tuloksena voidaan toteuttaa asentoluokittelu. Luokittelijan toimivuutta havainnollistetaan Confusion Matrixilla. Otetaan kiihtyvyysanturilta 100kpl mittauksia oikeasta suunnasta ja verrataan niitä algoritmin ennustamiin tuloksiin. Jos tiedetty oikea suunta ja algoritmin arvaus on valtaosin sama, luokittelija toimii.
+Algoritmien opetuksen tuloksina voidaan toteuttaa asentoluokittelu. Luokittelijan toimivuutta havainnollistetaan Confusion Matrixilla. Otetaan kiihtyvyysanturilta 100kpl mittauksia oikeasta suunnasta ja verrataan niitä algoritmin ennustamiin tuloksiin. Jos tiedetty oikea suunta ja algoritmin arvaus on valtaosin sama, luokittelija toimii.
 
 ![CM_Kmeans](documents/CM_kmeans.png)<br>
 *Confusion Matrix K-means algoritmin tuloksista*
