@@ -16,8 +16,11 @@ Projektin tavoitteena oli toteuttaa järjestelmä, joka:
 
 ## Arkkitehtuurikuva
 
-![arkkitehtuurikuva](documents/Arkkitehtuurikuva_01.png)<br>
+![arkkitehtuurikuva1](documents/Arkkitehtuurikuva_01.png)<br>
 *Tiedonsiirtoyhteyksiä ja projektin eri komponentteja kuvaava arkkitehtuurikaavio.*
+
+![arkkitehtuurikuva2](documents/Arkkitehtuurikuva_02.png)<br>
+*Projektin koneoppimispuolen kuvaava arkkitehtuurikaavio.*
 
 ## Työkalut ja laitteet
 
