@@ -65,3 +65,7 @@ K-means algoritmin opetuksen tuloksena voidaan toteuttaa asentoluokittelu. Luoki
 
 ![CM_Kmeans](documents/CM_kmeans.png)<br>
 *Confusion Matrix K-means algoritmin tuloksista*
+
+
+![RF_CM_kuva](documents/RF_CM_kuva.png)<br>
+*Confusion Matrix Random Forest luokittelun tuloksista*
