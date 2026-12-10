@@ -72,3 +72,7 @@ Algoritmien opetuksen tuloksina voidaan toteuttaa asentoluokittelu. Luokittelija
 
 ![RF_CM_kuva](documents/RF_CM_kuva.png)<br>
 *Confusion Matrix Random Forest luokittelun tuloksista*
+
+## Yhteenveto lopputuloksista
+
+Projekti antoi hyvät valmiudet langattomiin tiedonsiirtoprotokolliin. Sekä K-means että Random Forest menetelmällä tehdyt luokittelijat toimivat hyvin.
