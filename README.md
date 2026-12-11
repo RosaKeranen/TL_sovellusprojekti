@@ -79,4 +79,4 @@ Projekti antoi hyvät valmiudet langattomiin tiedonsiirtoprotokolliin. Sekä K-m
 
 ## Posteri
 
-[Posteri](documents/TVT25SPL_Ryhma_27.pdf)
+Posteri -muotoinen yhteenveto projektista: [PDF](documents/TVT25SPL_Ryhma_27.pdf)
