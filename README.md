@@ -76,3 +76,7 @@ Algoritmien opetuksen tuloksina voidaan toteuttaa asentoluokittelu. Luokittelija
 ## Yhteenveto lopputuloksista
 
 Projekti antoi hyvät valmiudet langattomiin tiedonsiirtoprotokolliin. Sekä K-means että Random Forest menetelmällä tehdyt luokittelijat toimivat hyvin.
+
+## Posteri
+
+![Posteri](documents/TVT25SPL_Ryhma_27.pdf)
