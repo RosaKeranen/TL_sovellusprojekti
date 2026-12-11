@@ -2,6 +2,11 @@
 
 Tässä projektissa on tarkoitus suunnitella Nordic nRF5340 Development Kit:llä client, joka mittaa dataa kiihtyvyysanturista ja välittää tietoa langattomasti IoT-reitittimelle. Reititn välittää dataa omalle Linux-palvelimelle, mikä tarjoaa rajapinnat datan jatkokäsittelyyn sekä koneoppimissovelluksiin.
 
+## Projektin tekijät
+
+- Olli-Pekka Heikkinen
+- Rosa Keränen
+
 ## Projektin tavoite
 
 Projektin tavoitteena oli toteuttaa järjestelmä, joka:
